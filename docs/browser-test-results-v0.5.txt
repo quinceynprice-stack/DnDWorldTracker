@@ -1,0 +1,5 @@
+Hosted navigation blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:38855/
+Call log:
+  - navigating to "http://127.0.0.1:38855/", waiting until "load"
+
+PASS: military forms, commanders, objectives, policies, recruitment, references, forecast, commit, physical reinforcement and join

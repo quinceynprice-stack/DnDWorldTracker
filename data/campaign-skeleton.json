@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "scenarioId": "unconfigured-campaign",
+  "mode": "configuration_required",
+  "provenance": "Empty generic campaign template; no canonical setting assumptions. Import original Luminar skeleton privately if desired.",
+  "day": null,
+  "calendarDate": null,
+  "seed": null,
+  "rules": null,
+  "map": {
+    "image": null,
+    "scale": null
+  },
+  "regions": [],
+  "factions": [],
+  "locations": [],
+  "routes": [],
+  "formations": [],
+  "convoys": [],
+  "obelisks": [],
+  "modifiers": [],
+  "events": []
+}
