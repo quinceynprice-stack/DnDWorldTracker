@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><title>DnDWorldTracker v0.6 report</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;max-width:1100px;margin:0 auto;padding:32px;background:#f6f8fb;color:#1e2a35;line-height:1.5}
+h1,h2,h3{color:#17212a} .card{background:#fff;border:1px solid #d8e0e8;border-radius:14px;padding:20px;margin:18px 0} img{max-width:100%;border:1px solid #d8e0e8;border-radius:12px;background:#fff} code{background:#eef2f6;padding:2px 6px;border-radius:5px} ul{margin-top:8px} .small{color:#556270;font-size:14px}
+</style>
+<body>
+<h1>DnDWorldTracker / Luminar v0.6 implementation report</h1>
+<p class="small">Prepared for the v0.6 update request: option B warcamp icon (with a small flag), staging-post double-tent icon retained, and 5eTools integration added through the reference-provider seam.</p>
+<div class="card"><h2>What was delivered</h2><ul>
+<li>New <b>fortified encampment + flag</b> map icon for <code>warcamp</code> locations.</li>
+<li>The existing <b>double-tent icon</b> is retained for lighter forward <code>camp</code> / staging-post sites.</li>
+<li>All demo fixtures updated so the Covenant front has a <b>staging post</b> plus a separate <b>rear warcamp</b> with a new connecting route <code>r6</code>.</li>
+<li><b>5eTools source connection</b> inside Military → References, using a GitHub repo or GitHub Pages URL that exposes the usual <code>data/</code> structure.</li>
+<li>Import actions for <b>creature source files</b>, <b>spell source files</b>, and the detected <b>items library</b>.</li>
+<li>Manual local JSON import remains available as the fallback path.</li>
+</ul></div>
+<div class="card"><h2>Area 1 — Map icon update and scenario structure</h2>
+<p>The icon split now makes staging posts and true warcamps visually distinct. This is supported by data changes, not just art changes: the demos include a separate Covenant rear warcamp which now acts as the recruiting hub behind the front-line staging post.</p>
+<img src="screenshots/v0.6-map-legend.png" alt="Map legend and scenario change callout">
+</div>
+<div class="card"><h2>Area 2 — Military references panel</h2>
+<p>The References tab now has a two-lane workflow. The first lane connects to a 5eTools-style external source and imports selected source files. The second lane keeps the original manual JSON import path. Imported entries are merged into the local catalogue and then searchable immediately.</p>
+<img src="screenshots/v0.6-reference-workflow.png" alt="References panel workflow callout">
+</div>
+<div class="card"><h2>Area 3 — 5eTools integration seam</h2>
+<p>The integration stays deliberately narrow. The app does not bundle 5eTools data into the shipped package. Instead, it fetches source indexes and selected JSON files on demand, normalises them into compact local reference rows, and stores those rows inside the workspace.</p>
+<img src="screenshots/v0.6-integration-flow.png" alt="5eTools integration flow diagram">
+<p class="small">Operational note: the uploaded <code>my-5etoolszip.zip</code> was empty in this environment, so the delivered integration emphasises repo / Pages connectivity rather than ZIP ingestion.</p>
+</div>
+<div class="card"><h2>Key files changed</h2><ul>
+<li><code>src/ui.js</code> — new warcamp icon and retained staging-post icon behaviour.</li>
+<li><code>src/military-ui.js</code> — v0.6 References workflow and import actions.</li>
+<li><code>src/reference-provider.js</code> — GitHub / Pages source parsing, source-index connection, and selected-file import helpers.</li>
+<li><code>src/military.js</code> — provider state included in military defaults and validation.</li>
+<li><code>data/*.json</code> — demo-fixture updates for the rear warcamp / staging-post split and recruitment source location.</li>
+<li><code>tests/military.test.js</code> — helper and fixture regression coverage for the new provider / scenario state.</li>
+</ul></div>
+<div class="card"><h2>Validation</h2><ul>
+<li><b>Node test suite:</b> 55 / 55 tests passing.</li>
+<li><b>Build:</b> <code>python3 build.py</code> completed successfully.</li>
+<li><b>Syntax checks:</b> <code>node --check src/ui.js</code>, <code>src/military-ui.js</code> and <code>src/reference-provider.js</code> all passed.</li>
+</ul><p>See <code>docs/engine-test-results-v0.6.txt</code> and <code>docs/browser-test-results-v0.6.txt</code> inside the package for the recorded outputs.</p></div>
+</body></html>

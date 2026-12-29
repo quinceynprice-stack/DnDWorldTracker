@@ -209,8 +209,8 @@
     },
     {
       "id": "covenant_post",
-      "name": "Demo Covenant staging position",
-      "type": "warcamp",
+      "name": "Demo Covenant staging post",
+      "type": "camp",
       "regionId": "demo_front",
       "controller": "covenant",
       "coordinates": {
@@ -238,6 +238,39 @@
         "construction": 0
       },
       "fortification": 0.15,
+      "quarantine": false
+    },
+    {
+      "id": "covenant_warcamp",
+      "name": "Demo Covenant rear warcamp",
+      "type": "warcamp",
+      "regionId": "demo_front",
+      "controller": "covenant",
+      "coordinates": {
+        "x": 0.92,
+        "y": 0.9
+      },
+      "civilianPopulation": 260,
+      "plague": {
+        "susceptible": 248,
+        "exposed": 0,
+        "ill": 12,
+        "recovered": 0,
+        "deceased": 0
+      },
+      "stock": {
+        "food": 2300,
+        "medicine": 35,
+        "equipment": 140,
+        "construction": 90
+      },
+      "productionPerDay": {
+        "food": 260,
+        "medicine": 1,
+        "equipment": 2,
+        "construction": 1
+      },
+      "fortification": 0.35,
       "quarantine": false
     }
   ],
@@ -285,6 +318,15 @@
       "bidirectional": true,
       "travelDays": 2,
       "risk": 0.14,
+      "closed": false
+    },
+    {
+      "id": "r6",
+      "origin": "covenant_warcamp",
+      "destination": "covenant_post",
+      "bidirectional": true,
+      "travelDays": 1.25,
+      "risk": 0.05,
       "closed": false
     }
   ],
