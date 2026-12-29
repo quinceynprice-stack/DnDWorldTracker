@@ -1,0 +1,12 @@
+# Generated output and local-only data
+/dist/
+/Luminar.html
+/maps/
+/private/
+/saves/
+*.workspace.json
+luminar-workspace.json
+luminar-backup.json
+__pycache__/
+.pytest_cache/
+.DS_Store
