@@ -1,0 +1,34 @@
+{
+  "sources": 125,
+  "bestiary": 106,
+  "spells": 17,
+  "items": 2,
+  "rows": 8036,
+  "byKind": {
+    "creature": 4454,
+    "spell": 936,
+    "item": 2646
+  },
+  "errors": [],
+  "serializedMB": 10.870294,
+  "aboleth": {
+    "speed": {
+      "walk": 10,
+      "swim": 40
+    },
+    "hasActions": true,
+    "hasTraits": true,
+    "hasLegendary": true
+  },
+  "greatsword": {
+    "category": "Weapons",
+    "tags": [
+      "martial",
+      "H",
+      "2H",
+      "Heavy",
+      "Two-handed",
+      "Graze"
+    ]
+  }
+}

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.7.0 — Usability and compendium refinement
+- Structured, categorised reference cache, detailed source records, bulk selection and search/filtering.
+- Searchable kit editor with optional quality and paid outfitting/upgrade costs.
+- Faction summary, grouped formation and settlement inspectors, sortable ledger and checkpoint trends.
+- Human-readable event journal, daily balances, grouping/filtering, forecast deltas and report presentation.
+- Optional D&D reference attachments to party/world events.
+- New automated regression and UI tests; both release branch capitalisations supported.
+
+
 ## 0.6.1 — Archive-verified connector correction
 - Resolve bestiary and spell index paths relative to their respective directories.
 - Import both general items and base equipment; prefer XMM and XPHB in source pickers.

@@ -1,4 +1,4 @@
-const CACHE='luminar-shell-d0f6a1c6f246a43e';
+const CACHE='luminar-shell-7fadc07623e64135';
 const FILES=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',event=>event.waitUntil(caches.open(CACHE).then(cache=>cache.addAll(FILES))));
 self.addEventListener('activate',event=>event.waitUntil(caches.keys().then(keys=>Promise.all(keys.filter(k=>k.startsWith('luminar-shell-')&&k!==CACHE).map(k=>caches.delete(k))))));

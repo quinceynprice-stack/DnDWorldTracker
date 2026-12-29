@@ -1,0 +1,10 @@
+Hosted navigation blocked: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:43579/
+Call log:
+  - navigating to "http://127.0.0.1:43579/", waiting until "load"
+
+PASS: military forms, commanders, objectives, policies, recruitment, references, forecast, commit, physical reinforcement and join
+Hosted navigation blocked; using isolated HTML: Page.goto: net::ERR_BLOCKED_BY_ADMINISTRATOR at http://127.0.0.1:45909/
+Call log:
+  - navigating to "http://127.0.0.1:45909/", waiting until "load"
+
+PASS: faction ledger, rich references, filters, kit selection, saved kit, daily stock journal, discarded preview, shared references across new demo

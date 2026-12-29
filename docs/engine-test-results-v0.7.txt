@@ -1,0 +1,408 @@
+TAP version 13
+# Balanced seed range 0–24: day-30 food 14488 to 15395 ; shortage events: 116
+# Subtest: B01 original scenario and saves remain unchanged; balanced fixture opt-in
+ok 1 - B01 original scenario and saves remain unchanged; balanced fixture opt-in
+  ---
+  duration_ms: 4.913279
+  type: 'test'
+  ...
+# Subtest: B02 deterministic balanced preview, commit and day batching
+ok 2 - B02 deterministic balanced preview, commit and day batching
+  ---
+  duration_ms: 70.833405
+  type: 'test'
+  ...
+# Subtest: B03 import ledger reflects quantity and control, ceilings and disruption
+ok 3 - B03 import ledger reflects quantity and control, ceilings and disruption
+  ---
+  duration_ms: 4.98886
+  type: 'test'
+  ...
+# Subtest: B04 automatic convoys allocate real stock and cannot bypass road closure
+ok 4 - B04 automatic convoys allocate real stock and cannot bypass road closure
+  ---
+  duration_ms: 58.168458
+  type: 'test'
+  ...
+# Subtest: B05 no duplicate active lane convoys or impossible cargo
+ok 5 - B05 no duplicate active lane convoys or impossible cargo
+  ---
+  duration_ms: 69.365648
+  type: 'test'
+  ...
+# Subtest: B06 independent party and NPC effects, note-only event and food loss
+ok 6 - B06 independent party and NPC effects, note-only event and food loss
+  ---
+  duration_ms: 7.499285
+  type: 'test'
+  ...
+# Subtest: B07 25 seeds × 30 days: resource/population audit and meaningful reserve
+ok 7 - B07 25 seeds × 30 days: resource/population audit and meaningful reserve
+  ---
+  duration_ms: 4556.814453
+  type: 'test'
+  ...
+# Subtest: B08 long run 90 days, conservation and no spontaneous resource creation
+ok 8 - B08 long run 90 days, conservation and no spontaneous resource creation
+  ---
+  duration_ms: 1571.689369
+  type: 'test'
+  ...
+# Subtest: B09 disabled economy pauses new imports and automatic convoys
+ok 9 - B09 disabled economy pauses new imports and automatic convoys
+  ---
+  duration_ms: 9.439844
+  type: 'test'
+  ...
+# Subtest: T01 deterministic replay 7 days
+ok 10 - T01 deterministic replay 7 days
+  ---
+  duration_ms: 49.904029
+  type: 'test'
+  ...
+# Subtest: T02 preview does not mutate live state
+ok 11 - T02 preview does not mutate live state
+  ---
+  duration_ms: 13.416713
+  type: 'test'
+  ...
+# Subtest: T03 commit exact forecast once
+ok 12 - T03 commit exact forecast once
+  ---
+  duration_ms: 12.442868
+  type: 'test'
+  ...
+# Subtest: T04 batch equals daily
+ok 13 - T04 batch equals daily
+  ---
+  duration_ms: 21.752087
+  type: 'test'
+  ...
+# Subtest: T05 dispatch/delay/arrival conservation
+ok 14 - T05 dispatch/delay/arrival conservation
+  ---
+  duration_ms: 7.002428
+  type: 'test'
+  ...
+# Subtest: T06 movement and closure
+ok 15 - T06 movement and closure
+  ---
+  duration_ms: 6.749402
+  type: 'test'
+  ...
+# Subtest: T07 shortage and relief
+ok 16 - T07 shortage and relief
+  ---
+  duration_ms: 2.293693
+  type: 'test'
+  ...
+# Subtest: T08 autonomous decisions and neutral not enemy
+ok 17 - T08 autonomous decisions and neutral not enemy
+  ---
+  duration_ms: 8.295446
+  type: 'test'
+  ...
+# Subtest: T09 engagement/retreat bounded
+ok 18 - T09 engagement/retreat bounded
+  ---
+  duration_ms: 1.633052
+  type: 'test'
+  ...
+# Subtest: T10 disease compartments and configured contact
+ok 19 - T10 disease compartments and configured contact
+  ---
+  duration_ms: 10.679061
+  type: 'test'
+  ...
+# Subtest: T11 local obelisk and medicine effects / hidden disabled
+ok 20 - T11 local obelisk and medicine effects / hidden disabled
+  ---
+  duration_ms: 2.320712
+  type: 'test'
+  ...
+# Subtest: T12 modifier start/end and no drift
+ok 21 - T12 modifier start/end and no drift
+  ---
+  duration_ms: 6.228259
+  type: 'test'
+  ...
+# Subtest: T13 scheduled transaction once and audit
+ok 22 - T13 scheduled transaction once and audit
+  ---
+  duration_ms: 10.766511
+  type: 'test'
+  ...
+# Subtest: T14 freeze readiness, audited edit, veto recomputation
+ok 23 - T14 freeze readiness, audited edit, veto recomputation
+  ---
+  duration_ms: 16.048145
+  type: 'test'
+  ...
+# Subtest: T15 workspace roundtrip and rejection
+ok 24 - T15 workspace roundtrip and rejection
+  ---
+  duration_ms: 21.391803
+  type: 'test'
+  ...
+# Subtest: T16 fork rollback deterministic and original preserved
+ok 25 - T16 fork rollback deterministic and original preserved
+  ---
+  duration_ms: 37.054667
+  type: 'test'
+  ...
+# Subtest: T17 player export explicit due approved reports only
+ok 26 - T17 player export explicit due approved reports only
+  ---
+  duration_ms: 0.655462
+  type: 'test'
+  ...
+# Subtest: T18 skeleton remains exact, blocks preview
+ok 27 - T18 skeleton remains exact, blocks preview
+  ---
+  duration_ms: 0.198755
+  type: 'test'
+  ...
+# Subtest: T19 major alert stops and resumes exact
+ok 28 - T19 major alert stops and resumes exact
+  ---
+  duration_ms: 19.933941
+  type: 'test'
+  ...
+# Subtest: T20 coordinates independent of times, IDs and replace image
+ok 29 - T20 coordinates independent of times, IDs and replace image
+  ---
+  duration_ms: 21.775152
+  type: 'test'
+  ...
+# Subtest: T22 30-day runs, 25 seeds, ledgers reconcile
+ok 30 - T22 30-day runs, 25 seeds, ledgers reconcile
+  ---
+  duration_ms: 3739.387986
+  type: 'test'
+  ...
+# Subtest: T23 clock increments, partial days do not execute twice
+ok 31 - T23 clock increments, partial days do not execute twice
+  ---
+  duration_ms: 6.157604
+  type: 'test'
+  ...
+# Subtest: T24 causal factors and before/after
+ok 32 - T24 causal factors and before/after
+  ---
+  duration_ms: 3.19568
+  type: 'test'
+  ...
+# Subtest: M01 composition, kit and leader change effective power without changing raw troop numbers
+ok 33 - M01 composition, kit and leader change effective power without changing raw troop numbers
+  ---
+  duration_ms: 2.865802
+  type: 'test'
+  ...
+# Subtest: M02 leader morale is effective, not permanent or compounded
+ok 34 - M02 leader morale is effective, not permanent or compounded
+  ---
+  duration_ms: 15.050412
+  type: 'test'
+  ...
+# Subtest: M03 equipment shortage reduces power and friendly stores replenish it
+ok 35 - M03 equipment shortage reduces power and friendly stores replenish it
+  ---
+  duration_ms: 3.026309
+  type: 'test'
+  ...
+# Subtest: M04 manual training waits, creates physical detachment, joins once, preserves census/resources
+ok 36 - M04 manual training waits, creates physical detachment, joins once, preserves census/resources
+  ---
+  duration_ms: 26.336598
+  type: 'test'
+  ...
+# Subtest: M05 insufficient healthy civilians or equipment blocks graduation without debiting people
+ok 37 - M05 insufficient healthy civilians or equipment blocks graduation without debiting people
+  ---
+  duration_ms: 5.368563
+  type: 'test'
+  ...
+# Subtest: M06 blocked friendly route prevents training completion
+ok 38 - M06 blocked friendly route prevents training completion
+  ---
+  duration_ms: 3.321447
+  type: 'test'
+  ...
+# Subtest: M07 strategic fallback and finite automatic recruitment
+ok 39 - M07 strategic fallback and finite automatic recruitment
+  ---
+  duration_ms: 304.80751
+  type: 'test'
+  ...
+# Subtest: M08 manual orders bypass alternative objective selection
+ok 40 - M08 manual orders bypass alternative objective selection
+  ---
+  duration_ms: 24.332806
+  type: 'test'
+  ...
+# Subtest: M09 preview isolation, save/reload and seeded replay
+ok 41 - M09 preview isolation, save/reload and seeded replay
+  ---
+  duration_ms: 236.862113
+  type: 'test'
+  ...
+# Subtest: M10 local compendium provider indexes names/source/CR without copying statblock text
+ok 42 - M10 local compendium provider indexes names/source/CR without copying statblock text
+  ---
+  duration_ms: 0.757504
+  type: 'test'
+  ...
+# Subtest: M12 5eTools provider helpers normalise repository URLs and new warcamp fixture remains distinct from staging post
+ok 43 - M12 5eTools provider helpers normalise repository URLs and new warcamp fixture remains distinct from staging post
+  ---
+  duration_ms: 0.735461
+  type: 'test'
+  ...
+# Subtest: M11 10-seed 30-day audit
+ok 44 - M11 10-seed 30-day audit
+  ---
+  duration_ms: 2041.666594
+  type: 'test'
+  ...
+# Subtest: 5eTools relative indexes and both item files import correctly
+ok 45 - 5eTools relative indexes and both item files import correctly
+  ---
+  duration_ms: 4.39517
+  type: 'test'
+  ...
+# Subtest: item taxonomy, edition and property tags are structured; source variants have unique IDs
+ok 46 - item taxonomy, edition and property tags are structured; source variants have unique IDs
+  ---
+  duration_ms: 1.580344
+  type: 'test'
+  ...
+# Subtest: rich creature records remain separate from compact campaign references
+ok 47 - rich creature records remain separate from compact campaign references
+  ---
+  duration_ms: 0.337811
+  type: 'test'
+  ...
+# Subtest: faction totals match demo and regional stock; exclude merged formations from active count
+ok 48 - faction totals match demo and regional stock; exclude merged formations from active count
+  ---
+  duration_ms: 1.75934
+  type: 'test'
+  ...
+# Subtest: daily site balance reconciles actual before and after inventories; survives serialization
+ok 49 - daily site balance reconciles actual before and after inventories; survives serialization
+  ---
+  duration_ms: 22.406238
+  type: 'test'
+  ...
+# Subtest: event rows present deltas and before/after in human readable form
+ok 50 - event rows present deltas and before/after in human readable form
+  ---
+  duration_ms: 1.056577
+  type: 'test'
+  ...
+# Subtest: gear upgrade charges actual friendly stock, cannot overspend or refund
+ok 51 - gear upgrade charges actual friendly stock, cannot overspend or refund
+  ---
+  duration_ms: 0.789982
+  type: 'test'
+  ...
+# Subtest: configured kit cost is included in recruitment budget
+ok 52 - configured kit cost is included in recruitment budget
+  ---
+  duration_ms: 4.38895
+  type: 'test'
+  ...
+# Subtest: bulk import reports a failed source without losing successful sources
+ok 53 - bulk import reports a failed source without losing successful sources
+  ---
+  duration_ms: 3.29632
+  type: 'test'
+  ...
+# Subtest: valid empty source is not an import failure
+ok 54 - valid empty source is not an import failure
+  ---
+  duration_ms: 0.393163
+  type: 'test'
+  ...
+# Subtest: event reference snapshots document cause without applying automatic rules
+ok 55 - event reference snapshots document cause without applying automatic rules
+  ---
+  duration_ms: 7.746261
+  type: 'test'
+  ...
+# Strategic 25-seed day-30 Covenant fit range: 70 76
+# Subtest: S01 escort follows actual road progress and arrival; no committed mutation
+ok 56 - S01 escort follows actual road progress and arrival; no committed mutation
+  ---
+  duration_ms: 17.848427
+  type: 'test'
+  ...
+# Subtest: S02 escort waits on a closed road, then resumes; baseline removal does not relocate party
+ok 57 - S02 escort waits on a closed road, then resumes; baseline removal does not relocate party
+  ---
+  duration_ms: 6.257122
+  type: 'test'
+  ...
+# Subtest: S03 remote escort cannot protect convoy; NPC modifiers do not move party
+ok 58 - S03 remote escort cannot protect convoy; NPC modifiers do not move party
+  ---
+  duration_ms: 3.62749
+  type: 'test'
+  ...
+# Subtest: S04 explicit travel and rollback: destination only on arrival
+ok 59 - S04 explicit travel and rollback: destination only on arrival
+  ---
+  duration_ms: 12.935148
+  type: 'test'
+  ...
+# Subtest: S05 default strategy plans siege, Crown reinforcement aborts operation, avoids repeated assault
+ok 60 - S05 default strategy plans siege, Crown reinforcement aborts operation, avoids repeated assault
+  ---
+  duration_ms: 253.027543
+  type: 'test'
+  ...
+# Subtest: S06 overwhelming and supplied force attacks; weak or undersupplied force holds
+ok 61 - S06 overwhelming and supplied force attacks; weak or undersupplied force holds
+  ---
+  duration_ms: 4.825628
+  type: 'test'
+  ...
+# Subtest: S07 siege blocks resupply; manual order prevents surrender of DM-controlled garrison
+ok 62 - S07 siege blocks resupply; manual order prevents surrender of DM-controlled garrison
+  ---
+  duration_ms: 6.340615
+  type: 'test'
+  ...
+# Subtest: S08 siege can force retreat and capture if enough shortage days and safe route
+ok 63 - S08 siege can force retreat and capture if enough shortage days and safe route
+  ---
+  duration_ms: 5.275265
+  type: 'test'
+  ...
+# Subtest: S09 manual orders override policy; siege veto stops operation
+ok 64 - S09 manual orders override policy; siege veto stops operation
+  ---
+  duration_ms: 1.795564
+  type: 'test'
+  ...
+# Subtest: S10 25-seed 30-day audit; no invented manpower or cargo
+ok 65 - S10 25-seed 30-day audit; no invented manpower or cargo
+  ---
+  duration_ms: 4441.574903
+  type: 'test'
+  ...
+# Subtest: S11 viable autonomous siege actually establishes when relief stays back
+ok 66 - S11 viable autonomous siege actually establishes when relief stays back
+  ---
+  duration_ms: 3.003996
+  type: 'test'
+  ...
+1..66
+# tests 66
+# suites 0
+# pass 66
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 7773.236476
